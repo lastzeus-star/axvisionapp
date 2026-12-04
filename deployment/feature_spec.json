@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "input": "JPEG, PNG, WebP, or BMP; decoded to grayscale before feature extraction",
+  "image_size": [
+    128,
+    128
+  ],
+  "grayscale": "Pillow convert('L')",
+  "resize": "Pillow BILINEAR",
+  "hog": {
+    "orientations": 9,
+    "pixels_per_cell": [
+      16,
+      16
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys",
+    "feature_shape": [
+      7,
+      7,
+      2,
+      2,
+      9
+    ],
+    "feature_count": 1764
+  },
+  "brightness_features": [
+    "brightness_mean",
+    "brightness_std",
+    "brightness_p10",
+    "brightness_p50",
+    "brightness_p90"
+  ],
+  "feature_count": 1769,
+  "score_semantics": "Uncalibrated LogisticRegression decision_function value; not accuracy or probability."
+}

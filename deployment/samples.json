@@ -1,0 +1,44 @@
+[
+  {
+    "id": "normal-01",
+    "image_url": "/api/samples/normal-01/image",
+    "label": 0,
+    "order": 1,
+    "filename": "normal-01.jpg"
+  },
+  {
+    "id": "normal-02",
+    "image_url": "/api/samples/normal-02/image",
+    "label": 0,
+    "order": 2,
+    "filename": "normal-02.jpg"
+  },
+  {
+    "id": "normal-03",
+    "image_url": "/api/samples/normal-03/image",
+    "label": 0,
+    "order": 3,
+    "filename": "normal-03.jpg"
+  },
+  {
+    "id": "defect-01",
+    "image_url": "/api/samples/defect-01/image",
+    "label": 1,
+    "order": 1,
+    "filename": "defect-01.jpg"
+  },
+  {
+    "id": "defect-02",
+    "image_url": "/api/samples/defect-02/image",
+    "label": 1,
+    "order": 2,
+    "filename": "defect-02.jpg"
+  },
+  {
+    "id": "defect-03",
+    "image_url": "/api/samples/defect-03/image",
+    "label": 1,
+    "order": 3,
+    "filename": "defect-03.jpg"
+  }
+]
